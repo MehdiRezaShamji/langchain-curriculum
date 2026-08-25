@@ -1,0 +1,23 @@
+Artificial intelligence (AI) is the simulation of human intelligence by machines.
+The term was coined by John McCarthy in 1956 at the Dartmouth Conference.
+AI systems are designed to perform tasks that typically require human intelligence.
+These tasks include visual perception, speech recognition, decision-making, and language translation.
+
+Machine learning is a subset of AI that allows systems to learn from data.
+Instead of being explicitly programmed, machine learning models improve through experience.
+Deep learning is a further subset that uses neural networks with many layers.
+Neural networks are inspired by the structure of the human brain.
+
+Natural language processing (NLP) is a branch of AI focused on human language.
+NLP allows computers to read, understand, and generate human language.
+Large language models like GPT are trained on vast amounts of text data.
+These models can generate coherent and contextually relevant text.
+
+Computer vision is another major branch of AI.
+It enables machines to interpret and understand visual information from the world.
+Applications include facial recognition, object detection, and medical imaging.
+
+AI is being used across many industries including healthcare, finance, and education.
+In healthcare, AI helps diagnose diseases and discover new drugs.
+In finance, AI detects fraud and automates trading decisions.
+The future of AI holds great promise but also raises important ethical questions.
